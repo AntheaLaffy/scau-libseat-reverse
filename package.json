@@ -2,6 +2,7 @@
   "name": "libseat-scau-mcp",
   "version": "0.1.0",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "description": "SCAU 图书馆座位预约系统（libseat.scau.edu.cn）外置 MCP：账号密码自动登录 + 验证码求解插槽 + 预约/签到/取消",
   "main": "server.mjs",

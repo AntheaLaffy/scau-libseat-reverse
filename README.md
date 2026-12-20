@@ -1,5 +1,7 @@
 # 华南农业大学图书馆座位预约系统逆向（libseat.scau.edu.cn）
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 对图书馆座位预约系统的协议逆向，外加一个 stdio MCP server（**36 个工具**）：账号密码登录
 （走统一身份认证，**免验证码**）、查空座与实时空位、房间详情与平面图、提交/取消预约、
 签到签退、暂离归位、续座、智能规划与批量下单、空间组队与同行成员、公告/FAQ/假期、
@@ -317,3 +319,6 @@ node logintest.mjs --captcha AB3D --watch 60  # 追加会话寿命观测（最�
 > 沙箱提示：Codex 的受限执行环境里，嵌套子进程的管道会丢数据（`smoke.mjs` 会拿不到任何回复）。
 > 在普通终端里跑 `node smoke.mjs` 是正常的；这不是 server 的问题。
 
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 许可证。
